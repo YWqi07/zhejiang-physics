@@ -1,0 +1,4 @@
+interface:
+  display_name: "浙江高三物理命题"
+  short_description: "生成浙江高三原创物理题，交付可编辑 Word、打印 PDF、教师解析和验收单"
+  default_prompt: "用 $zhejiang-physics 出一组浙江高三电磁感应变式题，从基础到综合，分开给出学生题面和教师解析。"
