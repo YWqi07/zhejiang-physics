@@ -1,6 +1,29 @@
 # 浙江高三物理命题 · zhejiang-physics
 
-[下载安装包](https://github.com/YWqi07/zhejiang-physics/releases/latest/download/zhejiang-physics.zip) · [查看版本说明](https://github.com/YWqi07/zhejiang-physics/releases) · [反馈问题](https://github.com/YWqi07/zhejiang-physics/issues) · [MIT 许可证](LICENSE)
+[原版稳定包 ZIP](https://github.com/YWqi07/zhejiang-physics/releases/latest/download/zhejiang-physics.zip) · [查看所有版本](https://github.com/YWqi07/zhejiang-physics/releases) · [反馈问题](https://github.com/YWqi07/zhejiang-physics/issues) · [原版 MIT 许可证](LICENSE)
+
+## NBphysics 浙江高考物理命题与研题系统 · 联合预发布
+
+**[下载联合版 ZIP](https://github.com/YWqi07/zhejiang-physics/releases/download/nbphysics-v1.0.0-rc.1/nbphysics-exam-design.zip)　·　[下载 .skill](https://github.com/YWqi07/zhejiang-physics/releases/download/nbphysics-v1.0.0-rc.1/nbphysics-exam-design.skill)　·　[1.0.0-rc.1 版本说明与校验值](https://github.com/YWqi07/zhejiang-physics/releases/tag/nbphysics-v1.0.0-rc.1)**
+
+我们和 NBphysics 共同打造面向浙江高中物理教师的命题与研题系统。NBphysics 主导浙江卷研究、教材体系、绘图与排版，YWqi07 与 NBphysics 共同完善命题方法和科学性审查。
+
+- **命题**　结合人教版六册教材、浙江选考同题位和 62 组命题方法，设计原创题、实验改编和分步评分。
+- **绘图**　提供 21 类物理题图、49 份可修改的示例，涵盖仪表读数、实物连线、光路与空间装置。
+- **审题**　只用学生可见的信息独立复算，检查临界等号、条件遗漏和可能的多解。
+- **排版**　同一份题稿导出学生卷与教师卷，Word 可继续编辑公式，PDF 可直接打印。
+
+### 选择安装包
+
+联合版请下载上方的 `nbphysics-exam-design.zip`，解压后将 `nbphysics-exam-design` 文件夹放入宿主的技能目录。支持导入 `.skill` 的平台可选用同名技能包，两份内容相同，任选其一。GitHub 自动生成的 Source code 为本仓库源码快照。已有同名技能请先备份。
+
+给 WorkBuddy 的安装提示词
+
+```text
+请帮我从 https://github.com/YWqi07/zhejiang-physics/releases/download/nbphysics-v1.0.0-rc.1/nbphysics-exam-design.zip 下载并安装 nbphysics-exam-design，先核对同一发布页的 SHA256SUMS.txt。保留已有的 zhejiang-physics。
+```
+
+原版 `zhejiang-physics` 的稳定下载地址保持不变。原版内容适用本仓库 MIT 许可证，联合版各部分的许可与来源见安装包内的 `THIRD_PARTY.md` 和 `LICENSE-YWqi07.txt`。以下使用说明针对原版。
 
 ## 创作理念
 
